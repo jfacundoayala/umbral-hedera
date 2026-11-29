@@ -1,0 +1,148 @@
+{
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "coleccion",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "artista",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint64",
+          "name": "tema",
+          "type": "uint64"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "digest",
+          "type": "bytes32"
+        }
+      ],
+      "name": "ObraRegistrada",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "cantidad",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "colecciones",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "obras",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "artista",
+          "type": "address"
+        },
+        {
+          "internalType": "uint64",
+          "name": "tema",
+          "type": "uint64"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "digest",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "uint64",
+          "name": "fecha",
+          "type": "uint64"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "coleccion",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "artista",
+          "type": "address"
+        },
+        {
+          "internalType": "uint64",
+          "name": "tema",
+          "type": "uint64"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "digest",
+          "type": "bytes32"
+        }
+      ],
+      "name": "registrar",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "umbral",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "60a0604052348015600f57600080fd5b5033608052608051610456610035600039600081816061015261016801526104566000f3fe608060405234801561001057600080fd5b50600436106100575760003560e01c8063125dffad1461005c5780633b192447146100a05780638a880e5d146100b1578063c92850c7146100c6578063cc9e1ef71461014a575b600080fd5b6100837f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b600154604051908152602001610097565b6100c46100bf36600461038b565b61015d565b005b6101146100d43660046103e5565b6000602081905290815260409020805460018201546002909201546001600160a01b0382169267ffffffffffffffff600160a01b90930483169290911684565b604080516001600160a01b03909516855267ffffffffffffffff9384166020860152840191909152166060820152608001610097565b610083610158366004610407565b610345565b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146101c85760405162461bcd60e51b815260206004820152600b60248201526a1cdbdb1bc815535094905360aa1b60448201526064015b60405180910390fd5b6001600160a01b03841660009081526020819052604090206002015467ffffffffffffffff161561022b5760405162461bcd60e51b815260206004820152600d60248201526c7961207265676973747261646160981b60448201526064016101bf565b604080516080810182526001600160a01b0385811680835267ffffffffffffffff8681166020808601828152868801898152428516606089019081528d881660008181528086528b81209a518b5495518916600160a01b026001600160e01b03199096169a169990991793909317895590516001808a01919091559051600290980180549890951667ffffffffffffffff199098169790971790935585548087018755959094527fb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf690940180546001600160a01b0319168217905584519384529183018590529290917f5719e545e34ce16aa6083ca71b07d6aa36dda40aa18f4835c0a518d9e99abbfa910160405180910390a350505050565b6001818154811061035557600080fd5b6000918252602090912001546001600160a01b0316905081565b80356001600160a01b038116811461038657600080fd5b919050565b600080600080608085870312156103a157600080fd5b6103aa8561036f565b93506103b86020860161036f565b9250604085013567ffffffffffffffff811681146103d557600080fd5b9396929550929360600135925050565b6000602082840312156103f757600080fd5b6104008261036f565b9392505050565b60006020828403121561041957600080fd5b503591905056fea26469706673582212207408b0e57622c06532f69b977075e02bd07699b2c5f08cd5c6711c144618ff0464736f6c63430008270033"
+}

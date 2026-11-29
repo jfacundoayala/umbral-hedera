@@ -1,0 +1,44 @@
+{
+  "name": "umbral-hedera",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "preparar": "tsx --env-file=.env.local scripts/preparar.ts",
+    "prueba": "tsx --env-file=.env.local scripts/prueba-completa.ts",
+    "agente": "tsx --env-file=.env.local scripts/agente-comprador.ts"
+  },
+  "dependencies": {
+    "@hashgraph/hedera-wallet-connect": "^2.1.3",
+    "@hiero-ledger/proto": "^2.32.1",
+    "@hiero-ledger/sdk": "2.79.0",
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.5",
+    "@reown/appkit": "^1.8.24",
+    "@reown/appkit-controllers": "^1.8.24",
+    "@reown/walletkit": "^1.7.0",
+    "@walletconnect/modal": "^2.7.0",
+    "@x402/core": "^2.32.0",
+    "@x402/hedera": "^2.32.0",
+    "buffer": "^6.0.3",
+    "ethers": "^6.17.0",
+    "hedera-agent-kit": "^3.8.2",
+    "langchain": "^1.6.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vercel/node": "^33.0.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "solc": "^0.8.39",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
