@@ -11,6 +11,7 @@ export type Ruta =
   | { pantalla: "portada" }
   | { pantalla: "cielo" }
   | { pantalla: "obra"; id: string }
+  | { pantalla: "exposiciones" }
   | { pantalla: "abrir" }
   | { pantalla: "terminos" }
   | { pantalla: "privacidad" };
@@ -19,6 +20,7 @@ function leerRuta(): Ruta {
   const partes = location.hash.replace(/^#\/?/, "").split("?")[0].split("/");
   if (partes[0] === "cielo") return { pantalla: "cielo" };
   if (partes[0] === "obra" && partes[1]) return { pantalla: "obra", id: partes[1] };
+  if (partes[0] === "exposiciones") return { pantalla: "exposiciones" };
   if (partes[0] === "abrir") return { pantalla: "abrir" };
   if (partes[0] === "terminos") return { pantalla: "terminos" };
   if (partes[0] === "privacidad") return { pantalla: "privacidad" };

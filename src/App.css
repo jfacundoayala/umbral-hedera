@@ -252,3 +252,11 @@ textarea { min-height: 90px; resize: vertical; }
 }
 
 .donde { font-family: var(--gesto); font-size: clamp(18px, 1.6vw, 24px); color: var(--cobalto); margin: 14px 0 0; }
+
+/* ---------- Exposiciones ---------- */
+.nota-ejemplo { font-size: 13px; color: #a3a3a3; border-left: 2px solid var(--cobalto); padding-left: 12px; margin: 0 0 22px; max-width: 40em; }
+.expos { list-style: none; margin: 0 0 34px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.expos li { background: var(--superficie); border: 1px solid var(--mineral); padding: 20px; }
+.expos p { margin: 0; font-size: 14px; }
+.expo-tema { font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: var(--cobalto); }
+.expo-lugar { font-family: var(--gesto); font-size: 17px; color: var(--cobalto); margin: 0 0 10px !important; }

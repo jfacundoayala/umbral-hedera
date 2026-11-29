@@ -11,6 +11,7 @@ const pantalla = <K extends "Cielo" | "Ficha" | "Abrir">(k: K) => lazy(() => imp
 const Cielo = pantalla("Cielo");
 const Ficha = pantalla("Ficha");
 const Abrir = pantalla("Abrir");
+const Exposiciones = lazy(() => import("./Exposiciones"));
 const Legal = lazy(() => import("./Legal").then((m) => ({ default: m.Legal })));
 
 export default function App() {
@@ -51,6 +52,7 @@ export default function App() {
         <a className="marca" href="#/">UMBRAL</a>
         <nav>
           <a href="#/cielo" aria-current={activa("cielo")}>El cielo</a>
+          <a href="#/exposiciones" aria-current={activa("exposiciones")}>Exposiciones</a>
           <a href="#/abrir" aria-current={activa("abrir")}>Exponer una obra</a>
         </nav>
         <span className="hueco" />
@@ -70,6 +72,7 @@ export default function App() {
           {ruta.pantalla === "portada" && <Portada />}
           {ruta.pantalla === "cielo" && <Cielo />}
           {ruta.pantalla === "obra" && <Ficha key={ruta.id} id={ruta.id} sesion={sesion} />}
+          {ruta.pantalla === "exposiciones" && <Exposiciones />}
           {ruta.pantalla === "abrir" && <Abrir sesion={sesion} />}
           {(ruta.pantalla === "terminos" || ruta.pantalla === "privacidad") && <Legal cual={ruta.pantalla} />}
         </Suspense>
