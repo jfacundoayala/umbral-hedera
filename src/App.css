@@ -1,16 +1,18 @@
-/* Las letras (Bodoni Moda e Inter) se cargan en index.html, con conexión anticipada. */
+/* Las letras (Cormorant Garamond, Manrope y Nothing You Could Do) se cargan en index.html, con conexión anticipada. */
 
 /* Identidad de Lucía: no inventar colores ni letras nuevas. */
 :root {
-  --marfil: #f2efe6;
-  --tinta: #191919;
-  --cobalto: #2445c7;
-  --niebla: #a1accb;
-  --mineral: #c9c6be;
-  --serif: "Bodoni Moda", "Didot", Georgia, serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --marfil: #191919;
+  --tinta: #f2f2ee;
+  --cobalto: #d4f51b;
+  --niebla: #6b6b6b;
+  --mineral: #3a3a3a;
+  --serif: "Cormorant Garamond", "Garamond", Georgia, serif;
+  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --margen: clamp(16px, 3vw, 40px);
-  --error: #a3231b;
+  --error: #ff7a6b;
+  --gesto: "Nothing You Could Do", "Cormorant Garamond", cursive;
+  --superficie: #242424;
 }
 
 * { box-sizing: border-box; }
@@ -22,7 +24,7 @@ a { color: inherit; }
 :focus-visible { outline: 2px solid var(--cobalto); outline-offset: 2px; }
 .error { color: var(--error); }
 
-.aviso { background: var(--tinta); color: var(--marfil); font-size: 12.5px; letter-spacing: .04em; padding: 8px var(--margen); }
+.aviso { background: var(--superficie); color: var(--tinta); border-bottom: 1px solid var(--mineral); font-size: 12.5px; letter-spacing: .04em; padding: 8px var(--margen); }
 .aviso-error { margin: 0; padding: 10px var(--margen); color: var(--error); border-bottom: 1px solid var(--mineral); }
 
 header { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; padding: 16px var(--margen); border-bottom: 1px solid var(--mineral); }
@@ -39,7 +41,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--cobalto); border-color: v
 .btn { display: inline-block; border: 1px solid var(--cobalto); background: transparent; color: var(--cobalto); padding: 9px 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; }
 .btn:hover:not(:disabled) { background: var(--cobalto); color: var(--marfil); }
 .btn.lleno { background: var(--cobalto); color: var(--marfil); }
-.btn.lleno:hover:not(:disabled) { background: #1b36a3; }
+.btn.lleno:hover:not(:disabled) { background: #bfe00f; }
 .btn:disabled { opacity: .4; cursor: not-allowed; }
 
 .rotulo { font-size: 11.5px; letter-spacing: .28em; text-transform: uppercase; color: var(--cobalto); margin: 0 0 8px; }
@@ -62,7 +64,7 @@ h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 
 .verbos svg { width: 52px; height: 52px; }
 .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; }
 .entrar { display: inline-flex; align-items: center; gap: 22px; background: var(--cobalto); color: var(--marfil); border: 0; padding: 20px 32px; font-size: 13.5px; letter-spacing: .34em; text-transform: uppercase; transition: background .2s, gap .2s; }
-.entrar:hover { background: #1b36a3; gap: 30px; }
+.entrar:hover { background: #bfe00f; gap: 30px; }
 .valor { font-size: 13.5px; max-width: 19em; line-height: 1.4; margin: 0; }
 .valor b { color: var(--cobalto); font-weight: 600; }
 .constelacion { position: relative; z-index: 2; width: 100%; aspect-ratio: 1 / 1; max-height: 86svh; justify-self: end; cursor: crosshair; }
@@ -121,7 +123,7 @@ h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 
 aside { padding: var(--margen); display: flex; flex-direction: column; gap: 24px; }
 .lectura blockquote { font-family: var(--serif); font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
 .lectura p { margin: 0 0 10px; }
-.foto { width: 100%; max-height: 360px; object-fit: contain; border: 1px solid var(--mineral); margin-bottom: 12px; background: #E9E5DA; }
+.foto { width: 100%; max-height: 360px; object-fit: contain; border: 1px solid var(--mineral); margin-bottom: 12px; background: var(--superficie); }
 .meta { font-size: 12.5px; }
 .fila-arriba { display: flex; justify-content: space-between; align-items: center; }
 .favorito { display: flex; align-items: center; gap: 8px; }
@@ -199,7 +201,7 @@ textarea { min-height: 90px; resize: vertical; }
 .ayuda-fondos p { margin: 0; flex: 1 1 280px; }
 .derechos { border: 1px solid var(--mineral); padding: 12px 14px 14px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .derechos legend { font-size: 13px; padding: 0 6px; }
-.derechos small { font-size: 12px; line-height: 1.45; color: #4a4a4a; }
+.derechos small { font-size: 12px; line-height: 1.45; color: #a3a3a3; }
 .pie { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 18px var(--margen); border-top: 1px solid var(--mineral); font-size: 12.5px; margin-top: 40px; }
 .pie span { flex: 1 1 auto; }
 .legal h3 { margin-top: 26px; font-size: 22px; }
@@ -248,3 +250,5 @@ textarea { min-height: 90px; resize: vertical; }
   .marca { padding: 10px 0; }
   .campo input[type="file"] { padding: 8px 0; }
 }
+
+.donde { font-family: var(--gesto); font-size: clamp(18px, 1.6vw, 24px); color: var(--cobalto); margin: 14px 0 0; }
